@@ -1,114 +1,114 @@
 ======================================================================
-LAYER COMPARISON RUN  sha=74b238ba306d127ca811e75441afee749e20e10a
+LAYER COMPARISON RUN  sha=e256522989a589b36d4d60750dfb85e85e6c0e1c
 ======================================================================
 corpus tokens: 2000
 comparing: base (main), mamba (experiments), ultra (experiments), kv (kv_cache), combined (all 4)
 
 --- base (main) ---
-INFO:fluidlayer.bulletproof:Session init: cdb6c1f3... (Level: NONE)
+INFO:fluidlayer.bulletproof:Session init: 4949ef98... (Level: NONE)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 25000, Max: 100000)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 16, Max: 32)
 INFO:fluidlayer.bulletproof:AdaptiveGatedSheaf initialized (M=16, r=4, d=16)
 INFO:fluidlayer.bulletproof:SAABranchBulletproof initialized successfully!
-INFO:fluidlayer.bulletproof:Session init: fc6061f4... (Level: NONE)
+INFO:fluidlayer.bulletproof:Session init: 51b8ad07... (Level: NONE)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 25000, Max: 100000)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 16, Max: 32)
 INFO:fluidlayer.bulletproof:AdaptiveGatedSheaf initialized (M=16, r=4, d=16)
 INFO:fluidlayer.bulletproof:SAABranchBulletproof initialized successfully!
-INFO:fluidlayer.bulletproof:Session init: be3d3adf... (Level: NONE)
+INFO:fluidlayer.bulletproof:Session init: f37daaab... (Level: NONE)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 25000, Max: 100000)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 16, Max: 32)
 INFO:fluidlayer.bulletproof:AdaptiveGatedSheaf initialized (M=16, r=4, d=16)
 INFO:fluidlayer.bulletproof:SAABranchBulletproof initialized successfully!
-INFO:fluidlayer.bulletproof:Session init: 443581b7... (Level: NONE)
+INFO:fluidlayer.bulletproof:Session init: 089dd19e... (Level: NONE)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 25000, Max: 100000)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 16, Max: 32)
 INFO:fluidlayer.bulletproof:AdaptiveGatedSheaf initialized (M=16, r=4, d=16)
 INFO:fluidlayer.bulletproof:SAABranchBulletproof initialized successfully!
-INFO:fluidlayer.bulletproof:Session init: 0b42161c... (Level: NONE)
+INFO:fluidlayer.bulletproof:Session init: 7aea5b17... (Level: NONE)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 25000, Max: 100000)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 16, Max: 32)
 INFO:fluidlayer.bulletproof:AdaptiveGatedSheaf initialized (M=16, r=4, d=16)
 INFO:fluidlayer.bulletproof:SAABranchBulletproof initialized successfully!
-INFO:fluidlayer.bulletproof:Session init: a70585ce... (Level: NONE)
+INFO:fluidlayer.bulletproof:Session init: a39657ca... (Level: NONE)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 25000, Max: 100000)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 16, Max: 32)
 INFO:fluidlayer.bulletproof:AdaptiveGatedSheaf initialized (M=16, r=4, d=16)
 INFO:fluidlayer.bulletproof:SAABranchBulletproof initialized successfully!
-INFO:fluidlayer.bulletproof:Session init: 377ccfe0... (Level: NONE)
+INFO:fluidlayer.bulletproof:Session init: 0405e17d... (Level: NONE)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 25000, Max: 100000)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 16, Max: 32)
 INFO:fluidlayer.bulletproof:AdaptiveGatedSheaf initialized (M=16, r=4, d=16)
 INFO:fluidlayer.bulletproof:SAABranchBulletproof initialized successfully!
-INFO:fluidlayer.bulletproof:Session init: 384fc363... (Level: NONE)
+INFO:fluidlayer.bulletproof:Session init: 858f2e0d... (Level: NONE)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 25000, Max: 100000)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 16, Max: 32)
 INFO:fluidlayer.bulletproof:AdaptiveGatedSheaf initialized (M=16, r=4, d=16)
 INFO:fluidlayer.bulletproof:SAABranchBulletproof initialized successfully!
-INFO:fluidlayer.bulletproof:Session init: 537fcc3e... (Level: NONE)
+INFO:fluidlayer.bulletproof:Session init: b284437b... (Level: NONE)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 25000, Max: 100000)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 16, Max: 32)
 INFO:fluidlayer.bulletproof:AdaptiveGatedSheaf initialized (M=16, r=4, d=16)
 INFO:fluidlayer.bulletproof:SAABranchBulletproof initialized successfully!
 
 --- mamba (experiments) ---
-INFO:superfluid_mamba:Session initialized: 3a4e9dad... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: b0c9dceb... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
 INFO:superfluid_mamba:SuperfluidDiffusion initialized (M=16, d=16, k=8)
 INFO:superfluid_mamba:GatedFusion initialized (d=16, tiers=4)
 INFO:superfluid_mamba:SuperfluidMambaFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: 27443fd6... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: e4f20661... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
 INFO:superfluid_mamba:SuperfluidDiffusion initialized (M=16, d=16, k=8)
 INFO:superfluid_mamba:GatedFusion initialized (d=16, tiers=4)
 INFO:superfluid_mamba:SuperfluidMambaFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: 4c5734ce... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 79964073... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
 INFO:superfluid_mamba:SuperfluidDiffusion initialized (M=16, d=16, k=8)
 INFO:superfluid_mamba:GatedFusion initialized (d=16, tiers=4)
 INFO:superfluid_mamba:SuperfluidMambaFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: deebebfb... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 8f106725... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
 INFO:superfluid_mamba:SuperfluidDiffusion initialized (M=16, d=16, k=8)
 INFO:superfluid_mamba:GatedFusion initialized (d=16, tiers=4)
 INFO:superfluid_mamba:SuperfluidMambaFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: af3d8d68... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 499654d1... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
 INFO:superfluid_mamba:SuperfluidDiffusion initialized (M=16, d=16, k=8)
 INFO:superfluid_mamba:GatedFusion initialized (d=16, tiers=4)
 INFO:superfluid_mamba:SuperfluidMambaFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: 33f0aa44... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 6c6b3783... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
 INFO:superfluid_mamba:SuperfluidDiffusion initialized (M=16, d=16, k=8)
 INFO:superfluid_mamba:GatedFusion initialized (d=16, tiers=4)
 INFO:superfluid_mamba:SuperfluidMambaFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: 3fbf281f... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: c42884b1... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
 INFO:superfluid_mamba:SuperfluidDiffusion initialized (M=16, d=16, k=8)
 INFO:superfluid_mamba:GatedFusion initialized (d=16, tiers=4)
 INFO:superfluid_mamba:SuperfluidMambaFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: 22905050... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 2d25c220... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
 INFO:superfluid_mamba:SuperfluidDiffusion initialized (M=16, d=16, k=8)
 INFO:superfluid_mamba:GatedFusion initialized (d=16, tiers=4)
 INFO:superfluid_mamba:SuperfluidMambaFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: 4bead233... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 17813582... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
@@ -117,7 +117,7 @@ INFO:superfluid_mamba:GatedFusion initialized (d=16, tiers=4)
 INFO:superfluid_mamba:SuperfluidMambaFluidLayer initialized successfully!
 
 --- ultra (experiments) ---
-INFO:superfluid_mamba:Session initialized: 90da90f9... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 6af731e0... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
@@ -126,26 +126,7 @@ INFO:ultra_fluid:AdaptiveRouter initialized (d=16, components=4)
 INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
 INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
 INFO:ultra_fluid:UltraFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: 6a845165... (Level: STANDARD)
-INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
-INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
-INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
-INFO:superfluid_mamba:SuperfluidDiffusion initialized (M=16, d=16, k=8)
-INFO:ultra_fluid:AdaptiveRouter initialized (d=16, components=4)
-INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
-INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
-INFO:ultra_fluid:UltraFluidLayer initialized successfully!
-INFO:ultra_fluid:UltraFluidStack initialized with 2 layers
-INFO:superfluid_mamba:Session initialized: 3c61fc16... (Level: STANDARD)
-INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
-INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
-INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
-INFO:superfluid_mamba:SuperfluidDiffusion initialized (M=16, d=16, k=8)
-INFO:ultra_fluid:AdaptiveRouter initialized (d=16, components=4)
-INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
-INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
-INFO:ultra_fluid:UltraFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: 935b5842... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: bb623fcf... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
@@ -155,7 +136,7 @@ INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
 INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
 INFO:ultra_fluid:UltraFluidLayer initialized successfully!
 INFO:ultra_fluid:UltraFluidStack initialized with 2 layers
-INFO:superfluid_mamba:Session initialized: 2c17867c... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 497626a4... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
@@ -164,26 +145,7 @@ INFO:ultra_fluid:AdaptiveRouter initialized (d=16, components=4)
 INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
 INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
 INFO:ultra_fluid:UltraFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: ada3764d... (Level: STANDARD)
-INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
-INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
-INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
-INFO:superfluid_mamba:SuperfluidDiffusion initialized (M=16, d=16, k=8)
-INFO:ultra_fluid:AdaptiveRouter initialized (d=16, components=4)
-INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
-INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
-INFO:ultra_fluid:UltraFluidLayer initialized successfully!
-INFO:ultra_fluid:UltraFluidStack initialized with 2 layers
-INFO:superfluid_mamba:Session initialized: 1ee0f6ee... (Level: STANDARD)
-INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
-INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
-INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
-INFO:superfluid_mamba:SuperfluidDiffusion initialized (M=16, d=16, k=8)
-INFO:ultra_fluid:AdaptiveRouter initialized (d=16, components=4)
-INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
-INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
-INFO:ultra_fluid:UltraFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: 0315d40c... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: eb4767f1... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
@@ -193,7 +155,7 @@ INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
 INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
 INFO:ultra_fluid:UltraFluidLayer initialized successfully!
 INFO:ultra_fluid:UltraFluidStack initialized with 2 layers
-INFO:superfluid_mamba:Session initialized: e49d1f2c... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: abcc73e3... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
@@ -202,26 +164,7 @@ INFO:ultra_fluid:AdaptiveRouter initialized (d=16, components=4)
 INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
 INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
 INFO:ultra_fluid:UltraFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: b1ab081c... (Level: STANDARD)
-INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
-INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
-INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
-INFO:superfluid_mamba:SuperfluidDiffusion initialized (M=16, d=16, k=8)
-INFO:ultra_fluid:AdaptiveRouter initialized (d=16, components=4)
-INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
-INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
-INFO:ultra_fluid:UltraFluidLayer initialized successfully!
-INFO:ultra_fluid:UltraFluidStack initialized with 2 layers
-INFO:superfluid_mamba:Session initialized: 52f3d384... (Level: STANDARD)
-INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
-INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
-INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
-INFO:superfluid_mamba:SuperfluidDiffusion initialized (M=16, d=16, k=8)
-INFO:ultra_fluid:AdaptiveRouter initialized (d=16, components=4)
-INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
-INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
-INFO:ultra_fluid:UltraFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: 05da2f9e... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: a44ecf9c... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
@@ -231,7 +174,7 @@ INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
 INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
 INFO:ultra_fluid:UltraFluidLayer initialized successfully!
 INFO:ultra_fluid:UltraFluidStack initialized with 2 layers
-INFO:superfluid_mamba:Session initialized: 7ca936b1... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 86ea2343... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
@@ -240,26 +183,7 @@ INFO:ultra_fluid:AdaptiveRouter initialized (d=16, components=4)
 INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
 INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
 INFO:ultra_fluid:UltraFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: d7e3d760... (Level: STANDARD)
-INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
-INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
-INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
-INFO:superfluid_mamba:SuperfluidDiffusion initialized (M=16, d=16, k=8)
-INFO:ultra_fluid:AdaptiveRouter initialized (d=16, components=4)
-INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
-INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
-INFO:ultra_fluid:UltraFluidLayer initialized successfully!
-INFO:ultra_fluid:UltraFluidStack initialized with 2 layers
-INFO:superfluid_mamba:Session initialized: 7d660e3a... (Level: STANDARD)
-INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
-INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
-INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
-INFO:superfluid_mamba:SuperfluidDiffusion initialized (M=16, d=16, k=8)
-INFO:ultra_fluid:AdaptiveRouter initialized (d=16, components=4)
-INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
-INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
-INFO:ultra_fluid:UltraFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: ea30dae0... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: b3f52afa... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
@@ -269,7 +193,7 @@ INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
 INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
 INFO:ultra_fluid:UltraFluidLayer initialized successfully!
 INFO:ultra_fluid:UltraFluidStack initialized with 2 layers
-INFO:superfluid_mamba:Session initialized: 479eaaf3... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: ffccc233... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
@@ -278,7 +202,83 @@ INFO:ultra_fluid:AdaptiveRouter initialized (d=16, components=4)
 INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
 INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
 INFO:ultra_fluid:UltraFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: 683edb59... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: f5374352... (Level: STANDARD)
+INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
+INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
+INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
+INFO:superfluid_mamba:SuperfluidDiffusion initialized (M=16, d=16, k=8)
+INFO:ultra_fluid:AdaptiveRouter initialized (d=16, components=4)
+INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
+INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
+INFO:ultra_fluid:UltraFluidLayer initialized successfully!
+INFO:ultra_fluid:UltraFluidStack initialized with 2 layers
+INFO:superfluid_mamba:Session initialized: ad7c34ba... (Level: STANDARD)
+INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
+INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
+INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
+INFO:superfluid_mamba:SuperfluidDiffusion initialized (M=16, d=16, k=8)
+INFO:ultra_fluid:AdaptiveRouter initialized (d=16, components=4)
+INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
+INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
+INFO:ultra_fluid:UltraFluidLayer initialized successfully!
+INFO:superfluid_mamba:Session initialized: c4ab5581... (Level: STANDARD)
+INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
+INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
+INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
+INFO:superfluid_mamba:SuperfluidDiffusion initialized (M=16, d=16, k=8)
+INFO:ultra_fluid:AdaptiveRouter initialized (d=16, components=4)
+INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
+INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
+INFO:ultra_fluid:UltraFluidLayer initialized successfully!
+INFO:ultra_fluid:UltraFluidStack initialized with 2 layers
+INFO:superfluid_mamba:Session initialized: 451d52ee... (Level: STANDARD)
+INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
+INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
+INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
+INFO:superfluid_mamba:SuperfluidDiffusion initialized (M=16, d=16, k=8)
+INFO:ultra_fluid:AdaptiveRouter initialized (d=16, components=4)
+INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
+INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
+INFO:ultra_fluid:UltraFluidLayer initialized successfully!
+INFO:superfluid_mamba:Session initialized: 11590675... (Level: STANDARD)
+INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
+INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
+INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
+INFO:superfluid_mamba:SuperfluidDiffusion initialized (M=16, d=16, k=8)
+INFO:ultra_fluid:AdaptiveRouter initialized (d=16, components=4)
+INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
+INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
+INFO:ultra_fluid:UltraFluidLayer initialized successfully!
+INFO:ultra_fluid:UltraFluidStack initialized with 2 layers
+INFO:superfluid_mamba:Session initialized: d35bc890... (Level: STANDARD)
+INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
+INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
+INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
+INFO:superfluid_mamba:SuperfluidDiffusion initialized (M=16, d=16, k=8)
+INFO:ultra_fluid:AdaptiveRouter initialized (d=16, components=4)
+INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
+INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
+INFO:ultra_fluid:UltraFluidLayer initialized successfully!
+INFO:superfluid_mamba:Session initialized: bb1e20bf... (Level: STANDARD)
+INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
+INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
+INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
+INFO:superfluid_mamba:SuperfluidDiffusion initialized (M=16, d=16, k=8)
+INFO:ultra_fluid:AdaptiveRouter initialized (d=16, components=4)
+INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
+INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
+INFO:ultra_fluid:UltraFluidLayer initialized successfully!
+INFO:ultra_fluid:UltraFluidStack initialized with 2 layers
+INFO:superfluid_mamba:Session initialized: 218b44b4... (Level: STANDARD)
+INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
+INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
+INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
+INFO:superfluid_mamba:SuperfluidDiffusion initialized (M=16, d=16, k=8)
+INFO:ultra_fluid:AdaptiveRouter initialized (d=16, components=4)
+INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
+INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
+INFO:ultra_fluid:UltraFluidLayer initialized successfully!
+INFO:superfluid_mamba:Session initialized: f1bdb569... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
@@ -290,45 +290,45 @@ INFO:ultra_fluid:UltraFluidLayer initialized successfully!
 INFO:ultra_fluid:UltraFluidStack initialized with 2 layers
 
 --- kv (kv_cache) ---
-INFO:superfluid_mamba:Session initialized: df8caedc... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 574f2eb6... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:SuperfluidMambaFluidLayerNP initialized successfully!
-INFO:superfluid_mamba:Session initialized: a4882bd2... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: ae6ad68b... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:SuperfluidMambaFluidLayerNP initialized successfully!
-INFO:superfluid_mamba:Session initialized: c95feb1d... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 1c24eeb4... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:SuperfluidMambaFluidLayerNP initialized successfully!
-INFO:superfluid_mamba:Session initialized: 4ff7db84... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: ac94aabb... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:SuperfluidMambaFluidLayerNP initialized successfully!
-INFO:superfluid_mamba:Session initialized: 3c0155ea... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 4bcabb1c... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:SuperfluidMambaFluidLayerNP initialized successfully!
-INFO:superfluid_mamba:Session initialized: a6118201... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 940e357f... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:SuperfluidMambaFluidLayerNP initialized successfully!
 
 --- combined (all 4) ---
-INFO:fluidlayer.bulletproof:Session init: c32baff1... (Level: NONE)
+INFO:fluidlayer.bulletproof:Session init: de5001e9... (Level: NONE)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 25000, Max: 100000)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 16, Max: 32)
 INFO:fluidlayer.bulletproof:AdaptiveGatedSheaf initialized (M=16, r=4, d=16)
 INFO:fluidlayer.bulletproof:SAABranchBulletproof initialized successfully!
-INFO:superfluid_mamba:Session initialized: 6c840981... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: fae32da8... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
 INFO:superfluid_mamba:SuperfluidDiffusion initialized (M=16, d=16, k=8)
 INFO:superfluid_mamba:GatedFusion initialized (d=16, tiers=4)
 INFO:superfluid_mamba:SuperfluidMambaFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: fb8fd1b9... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 04d341d5... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
@@ -337,7 +337,7 @@ INFO:ultra_fluid:AdaptiveRouter initialized (d=16, components=4)
 INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
 INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
 INFO:ultra_fluid:UltraFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: a4fe97a1... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 3aaf07d3... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
@@ -347,19 +347,19 @@ INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
 INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
 INFO:ultra_fluid:UltraFluidLayer initialized successfully!
 INFO:ultra_fluid:UltraFluidStack initialized with 2 layers
-INFO:fluidlayer.bulletproof:Session init: c2d95621... (Level: NONE)
+INFO:fluidlayer.bulletproof:Session init: 84351b2d... (Level: NONE)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 25000, Max: 100000)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 16, Max: 32)
 INFO:fluidlayer.bulletproof:AdaptiveGatedSheaf initialized (M=16, r=4, d=16)
 INFO:fluidlayer.bulletproof:SAABranchBulletproof initialized successfully!
-INFO:superfluid_mamba:Session initialized: 82239fb4... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 61ea8f7b... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
 INFO:superfluid_mamba:SuperfluidDiffusion initialized (M=16, d=16, k=8)
 INFO:superfluid_mamba:GatedFusion initialized (d=16, tiers=4)
 INFO:superfluid_mamba:SuperfluidMambaFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: 3debbf55... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 1aa4f13c... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
@@ -368,7 +368,7 @@ INFO:ultra_fluid:AdaptiveRouter initialized (d=16, components=4)
 INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
 INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
 INFO:ultra_fluid:UltraFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: ba9bb2de... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 324d89dc... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
@@ -378,19 +378,19 @@ INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
 INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
 INFO:ultra_fluid:UltraFluidLayer initialized successfully!
 INFO:ultra_fluid:UltraFluidStack initialized with 2 layers
-INFO:fluidlayer.bulletproof:Session init: ba44568c... (Level: NONE)
+INFO:fluidlayer.bulletproof:Session init: 833a84d1... (Level: NONE)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 25000, Max: 100000)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 16, Max: 32)
 INFO:fluidlayer.bulletproof:AdaptiveGatedSheaf initialized (M=16, r=4, d=16)
 INFO:fluidlayer.bulletproof:SAABranchBulletproof initialized successfully!
-INFO:superfluid_mamba:Session initialized: c71fea8a... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 9427124d... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
 INFO:superfluid_mamba:SuperfluidDiffusion initialized (M=16, d=16, k=8)
 INFO:superfluid_mamba:GatedFusion initialized (d=16, tiers=4)
 INFO:superfluid_mamba:SuperfluidMambaFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: 1774a8af... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 40776912... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
@@ -399,7 +399,7 @@ INFO:ultra_fluid:AdaptiveRouter initialized (d=16, components=4)
 INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
 INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
 INFO:ultra_fluid:UltraFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: 4233e894... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 53690878... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
@@ -409,19 +409,19 @@ INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
 INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
 INFO:ultra_fluid:UltraFluidLayer initialized successfully!
 INFO:ultra_fluid:UltraFluidStack initialized with 2 layers
-INFO:fluidlayer.bulletproof:Session init: 4f2489d0... (Level: NONE)
+INFO:fluidlayer.bulletproof:Session init: 3162cf05... (Level: NONE)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 25000, Max: 100000)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 16, Max: 32)
 INFO:fluidlayer.bulletproof:AdaptiveGatedSheaf initialized (M=16, r=4, d=16)
 INFO:fluidlayer.bulletproof:SAABranchBulletproof initialized successfully!
-INFO:superfluid_mamba:Session initialized: b6db6af2... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 5a619b31... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
 INFO:superfluid_mamba:SuperfluidDiffusion initialized (M=16, d=16, k=8)
 INFO:superfluid_mamba:GatedFusion initialized (d=16, tiers=4)
 INFO:superfluid_mamba:SuperfluidMambaFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: 52a69f54... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 456dfe28... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
@@ -430,7 +430,7 @@ INFO:ultra_fluid:AdaptiveRouter initialized (d=16, components=4)
 INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
 INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
 INFO:ultra_fluid:UltraFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: 14ad7d56... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 55dcc0a5... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
@@ -440,19 +440,19 @@ INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
 INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
 INFO:ultra_fluid:UltraFluidLayer initialized successfully!
 INFO:ultra_fluid:UltraFluidStack initialized with 2 layers
-INFO:fluidlayer.bulletproof:Session init: 57591e6c... (Level: NONE)
+INFO:fluidlayer.bulletproof:Session init: fd1f75dc... (Level: NONE)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 25000, Max: 100000)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 16, Max: 32)
 INFO:fluidlayer.bulletproof:AdaptiveGatedSheaf initialized (M=16, r=4, d=16)
 INFO:fluidlayer.bulletproof:SAABranchBulletproof initialized successfully!
-INFO:superfluid_mamba:Session initialized: 374759b8... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 53c346f3... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
 INFO:superfluid_mamba:SuperfluidDiffusion initialized (M=16, d=16, k=8)
 INFO:superfluid_mamba:GatedFusion initialized (d=16, tiers=4)
 INFO:superfluid_mamba:SuperfluidMambaFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: 1adfbf88... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 5e38d535... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
@@ -461,7 +461,7 @@ INFO:ultra_fluid:AdaptiveRouter initialized (d=16, components=4)
 INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
 INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
 INFO:ultra_fluid:UltraFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: 4ec8f82a... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 73e368de... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
@@ -471,19 +471,19 @@ INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
 INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
 INFO:ultra_fluid:UltraFluidLayer initialized successfully!
 INFO:ultra_fluid:UltraFluidStack initialized with 2 layers
-INFO:fluidlayer.bulletproof:Session init: 6dc72400... (Level: NONE)
+INFO:fluidlayer.bulletproof:Session init: f531c713... (Level: NONE)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 25000, Max: 100000)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 16, Max: 32)
 INFO:fluidlayer.bulletproof:AdaptiveGatedSheaf initialized (M=16, r=4, d=16)
 INFO:fluidlayer.bulletproof:SAABranchBulletproof initialized successfully!
-INFO:superfluid_mamba:Session initialized: 38972a51... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: a0b683eb... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
 INFO:superfluid_mamba:SuperfluidDiffusion initialized (M=16, d=16, k=8)
 INFO:superfluid_mamba:GatedFusion initialized (d=16, tiers=4)
 INFO:superfluid_mamba:SuperfluidMambaFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: cb462cfe... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 4930463d... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
@@ -492,7 +492,7 @@ INFO:ultra_fluid:AdaptiveRouter initialized (d=16, components=4)
 INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
 INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
 INFO:ultra_fluid:UltraFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: b9586a12... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: e44add47... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
@@ -502,19 +502,19 @@ INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
 INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
 INFO:ultra_fluid:UltraFluidLayer initialized successfully!
 INFO:ultra_fluid:UltraFluidStack initialized with 2 layers
-INFO:fluidlayer.bulletproof:Session init: 1bc3238a... (Level: NONE)
+INFO:fluidlayer.bulletproof:Session init: 4dd473e5... (Level: NONE)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 25000, Max: 100000)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 16, Max: 32)
 INFO:fluidlayer.bulletproof:AdaptiveGatedSheaf initialized (M=16, r=4, d=16)
 INFO:fluidlayer.bulletproof:SAABranchBulletproof initialized successfully!
-INFO:superfluid_mamba:Session initialized: 86aa43f9... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 8e6380c6... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
 INFO:superfluid_mamba:SuperfluidDiffusion initialized (M=16, d=16, k=8)
 INFO:superfluid_mamba:GatedFusion initialized (d=16, tiers=4)
 INFO:superfluid_mamba:SuperfluidMambaFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: 46de3837... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 59e2f446... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
@@ -523,7 +523,7 @@ INFO:ultra_fluid:AdaptiveRouter initialized (d=16, components=4)
 INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
 INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
 INFO:ultra_fluid:UltraFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: ae4b442b... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 9d0d52e1... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
@@ -533,19 +533,19 @@ INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
 INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
 INFO:ultra_fluid:UltraFluidLayer initialized successfully!
 INFO:ultra_fluid:UltraFluidStack initialized with 2 layers
-INFO:fluidlayer.bulletproof:Session init: c7faab28... (Level: NONE)
+INFO:fluidlayer.bulletproof:Session init: 6a68f14b... (Level: NONE)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 25000, Max: 100000)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 16, Max: 32)
 INFO:fluidlayer.bulletproof:AdaptiveGatedSheaf initialized (M=16, r=4, d=16)
 INFO:fluidlayer.bulletproof:SAABranchBulletproof initialized successfully!
-INFO:superfluid_mamba:Session initialized: 61f2801b... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 7ad8fbc2... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
 INFO:superfluid_mamba:SuperfluidDiffusion initialized (M=16, d=16, k=8)
 INFO:superfluid_mamba:GatedFusion initialized (d=16, tiers=4)
 INFO:superfluid_mamba:SuperfluidMambaFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: bb0a0b8f... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: d43474ed... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
@@ -554,7 +554,7 @@ INFO:ultra_fluid:AdaptiveRouter initialized (d=16, components=4)
 INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
 INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
 INFO:ultra_fluid:UltraFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: 15fd3f24... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 34f27ee9... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
@@ -564,19 +564,19 @@ INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
 INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
 INFO:ultra_fluid:UltraFluidLayer initialized successfully!
 INFO:ultra_fluid:UltraFluidStack initialized with 2 layers
-INFO:fluidlayer.bulletproof:Session init: 91ceeeb3... (Level: NONE)
+INFO:fluidlayer.bulletproof:Session init: 6eccfaac... (Level: NONE)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 25000, Max: 100000)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 16, Max: 32)
 INFO:fluidlayer.bulletproof:AdaptiveGatedSheaf initialized (M=16, r=4, d=16)
 INFO:fluidlayer.bulletproof:SAABranchBulletproof initialized successfully!
-INFO:superfluid_mamba:Session initialized: 446777f7... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 4fc26b31... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
 INFO:superfluid_mamba:SuperfluidDiffusion initialized (M=16, d=16, k=8)
 INFO:superfluid_mamba:GatedFusion initialized (d=16, tiers=4)
 INFO:superfluid_mamba:SuperfluidMambaFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: 5d8ad74e... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 2a90cbee... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
@@ -585,7 +585,7 @@ INFO:ultra_fluid:AdaptiveRouter initialized (d=16, components=4)
 INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
 INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
 INFO:ultra_fluid:UltraFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: 532d9173... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: aa0323de... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
@@ -595,19 +595,19 @@ INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
 INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
 INFO:ultra_fluid:UltraFluidLayer initialized successfully!
 INFO:ultra_fluid:UltraFluidStack initialized with 2 layers
-INFO:fluidlayer.bulletproof:Session init: baec55fa... (Level: NONE)
+INFO:fluidlayer.bulletproof:Session init: 8c85b28c... (Level: NONE)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 25000, Max: 100000)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 16, Max: 32)
 INFO:fluidlayer.bulletproof:AdaptiveGatedSheaf initialized (M=16, r=4, d=16)
 INFO:fluidlayer.bulletproof:SAABranchBulletproof initialized successfully!
-INFO:superfluid_mamba:Session initialized: 58c85ecf... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 9ec7e97c... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
 INFO:superfluid_mamba:SuperfluidDiffusion initialized (M=16, d=16, k=8)
 INFO:superfluid_mamba:GatedFusion initialized (d=16, tiers=4)
 INFO:superfluid_mamba:SuperfluidMambaFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: 6cd0a609... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 892a2cb5... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
@@ -616,7 +616,7 @@ INFO:ultra_fluid:AdaptiveRouter initialized (d=16, components=4)
 INFO:ultra_fluid:CrossAttentionFusion initialized (d=16, heads=4)
 INFO:ultra_fluid:MemoryCompressor initialized (d=16, compressed_d=8)
 INFO:ultra_fluid:UltraFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: 362c117e... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 7eac7869... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=16, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=16, d_state=16, d_conv=4)
@@ -635,7 +635,8 @@ INFO:httpx2:HTTP Request: GET https://huggingface.co/api/models/sshleifer/tiny-g
 INFO:httpx2:HTTP Request: HEAD https://huggingface.co/sshleifer/tiny-gpt2/resolve/main/model.safetensors "HTTP/1.1 404 Not Found"
 Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
 WARNING:huggingface_hub.utils._http:Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
-Loading weights:   0%|          | 0/29 [00:00<?, ?it/s]Loading weights: 100%|██████████| 29/29 [00:00<00:00, 19467.80it/s]
+INFO:httpx2:HTTP Request: GET https://huggingface.co/api/models/sshleifer/tiny-gpt2 "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/29 [00:00<?, ?it/s]Loading weights: 100%|██████████| 29/29 [00:00<00:00, 33034.99it/s]
 [transformers] [1mGPT2LMHeadModel LOAD REPORT[0m from: sshleifer/tiny-gpt2
 Key                                   | Status     |  | 
 --------------------------------------+------------+--+-
@@ -652,27 +653,26 @@ Notes:
 - UNEXPECTED:	can be ignored when loading from different task/architecture; not ok if you expect identical arch.
 [transformers] Token indices sequence length is longer than the specified maximum sequence length for this model (3407 > 1024). Running this sequence through the model will result in indexing errors
 WARNING:transformers.tokenization_utils_base:Token indices sequence length is longer than the specified maximum sequence length for this model (3407 > 1024). Running this sequence through the model will result in indexing errors
+INFO:httpx2:HTTP Request: GET https://huggingface.co/api/models/sshleifer/tiny-gpt2/commits/main "HTTP/1.1 200 OK"
 [transformers] `loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
 WARNING:transformers.modeling_utils:`loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
-INFO:httpx2:HTTP Request: GET https://huggingface.co/api/models/sshleifer/tiny-gpt2 "HTTP/1.1 200 OK"
-INFO:httpx2:HTTP Request: GET https://huggingface.co/api/models/sshleifer/tiny-gpt2/commits/main "HTTP/1.1 200 OK"
 INFO:httpx2:HTTP Request: GET https://huggingface.co/api/models/sshleifer/tiny-gpt2/discussions?p=0 "HTTP/1.1 200 OK"
-INFO:fluidlayer.bulletproof:Session init: 5027dcc5... (Level: NONE)
+INFO:httpx2:HTTP Request: GET https://huggingface.co/api/models/sshleifer/tiny-gpt2/commits/refs%2Fpr%2F2 "HTTP/1.1 200 OK"
+INFO:httpx2:HTTP Request: HEAD https://huggingface.co/sshleifer/tiny-gpt2/resolve/refs%2Fpr%2F2/model.safetensors.index.json "HTTP/1.1 404 Not Found"
+INFO:httpx2:HTTP Request: HEAD https://huggingface.co/sshleifer/tiny-gpt2/resolve/refs%2Fpr%2F2/model.safetensors "HTTP/1.1 302 Found"
+INFO:fluidlayer.bulletproof:Session init: cb4ad289... (Level: NONE)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 25000, Max: 100000)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 16, Max: 32)
 INFO:fluidlayer.bulletproof:AdaptiveGatedSheaf initialized (M=16, r=4, d=2)
 INFO:fluidlayer.bulletproof:SAABranchBulletproof initialized successfully!
-INFO:httpx2:HTTP Request: GET https://huggingface.co/api/models/sshleifer/tiny-gpt2/commits/refs%2Fpr%2F2 "HTTP/1.1 200 OK"
-INFO:httpx2:HTTP Request: HEAD https://huggingface.co/sshleifer/tiny-gpt2/resolve/refs%2Fpr%2F2/model.safetensors.index.json "HTTP/1.1 404 Not Found"
-INFO:httpx2:HTTP Request: HEAD https://huggingface.co/sshleifer/tiny-gpt2/resolve/refs%2Fpr%2F2/model.safetensors "HTTP/1.1 302 Found"
-INFO:superfluid_mamba:Session initialized: 2562053f... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: ebf8b552... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=2, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=2, d_state=16, d_conv=4)
 INFO:superfluid_mamba:SuperfluidDiffusion initialized (M=16, d=2, k=8)
 INFO:superfluid_mamba:GatedFusion initialized (d=2, tiers=4)
 INFO:superfluid_mamba:SuperfluidMambaFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: a38e9af2... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 8996cd04... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=2, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=2, d_state=16, d_conv=4)
@@ -680,7 +680,7 @@ INFO:superfluid_mamba:SuperfluidDiffusion initialized (M=16, d=2, k=8)
 INFO:ultra_fluid:AdaptiveRouter initialized (d=2, components=4)
 INFO:ultra_fluid:MemoryCompressor initialized (d=2, compressed_d=1)
 INFO:ultra_fluid:UltraFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: 044e8cab... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: c2349163... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=2, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=2, d_state=16, d_conv=4)
@@ -689,23 +689,23 @@ INFO:ultra_fluid:AdaptiveRouter initialized (d=2, components=4)
 INFO:ultra_fluid:MemoryCompressor initialized (d=2, compressed_d=1)
 INFO:ultra_fluid:UltraFluidLayer initialized successfully!
 INFO:ultra_fluid:UltraFluidStack initialized with 2 layers
-INFO:superfluid_mamba:Session initialized: a32fd3c9... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: afabfa0b... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=2, k=8)
 INFO:superfluid_mamba:SuperfluidMambaFluidLayerNP initialized successfully!
-INFO:fluidlayer.bulletproof:Session init: 623c3bbc... (Level: NONE)
+INFO:fluidlayer.bulletproof:Session init: c8febb13... (Level: NONE)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 25000, Max: 100000)
 INFO:fluidlayer.bulletproof:PerfectHashStore init (Capacity: 16, Max: 32)
 INFO:fluidlayer.bulletproof:AdaptiveGatedSheaf initialized (M=16, r=4, d=2)
 INFO:fluidlayer.bulletproof:SAABranchBulletproof initialized successfully!
-INFO:superfluid_mamba:Session initialized: 61814595... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 88d30010... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=2, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=2, d_state=16, d_conv=4)
 INFO:superfluid_mamba:SuperfluidDiffusion initialized (M=16, d=2, k=8)
 INFO:superfluid_mamba:GatedFusion initialized (d=2, tiers=4)
 INFO:superfluid_mamba:SuperfluidMambaFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: 29eb75cc... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 0d0eb48e... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=2, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=2, d_state=16, d_conv=4)
@@ -713,7 +713,7 @@ INFO:superfluid_mamba:SuperfluidDiffusion initialized (M=16, d=2, k=8)
 INFO:ultra_fluid:AdaptiveRouter initialized (d=2, components=4)
 INFO:ultra_fluid:MemoryCompressor initialized (d=2, compressed_d=1)
 INFO:ultra_fluid:UltraFluidLayer initialized successfully!
-INFO:superfluid_mamba:Session initialized: 3c586b7f... (Level: STANDARD)
+INFO:superfluid_mamba:Session initialized: 38cc541f... (Level: STANDARD)
 INFO:superfluid_mamba:PerfectHashStore initialized (Capacity: 25000, Max: 100000)
 INFO:superfluid_mamba:AdaptiveGatedSheaf initialized (M=16, r=4, d=2, k=8)
 INFO:superfluid_mamba:MambaSSM initialized (d_model=2, d_state=16, d_conv=4)
